@@ -9,7 +9,7 @@ It relies on a bug that exists in the replay memory history which causes the res
 5. Delete the "1" and the results of the Polar equation is now within the editable area including "r"
 
 ### Screen corruption glitch
-This causes the screen to corrupt before the CPU stops driving the LCD (Causing a single line to display) and powers off. Glitches causes the integrity check to fail, resulting in an automatic factory reset upon boot.
+This causes the screen to corrupt before the CPU stops driving the LCD (Presumably due to corrupted registers, causing a single line to display) and powers off. Glitches causes the integrity check to fail, resulting in an automatic factory reset upon boot.
 
 1. Execute `1⁄1r`.
 2. Press Abs 5 times.
