@@ -1,5 +1,5 @@
-## Rectangular to Polar Coordinates Glitch
-This serves as the basis to the below glitches.
+## Rectangular to Polar Coordinates Oversight
+This oversight serves as the basis to the below glitches.
 It relies on a bug that exists in the replay memory history which causes the results of the previous equation to instead appear in the editable area. It involves placing the radius "r" character within the editable area in COMP mode of which is it not designed for and therefore points to an unexpected memory address.
 
 1. Calculate `Pol(0,1)`.
