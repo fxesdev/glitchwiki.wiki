@@ -56,7 +56,7 @@ Please bear in mind that the version of Basic Overflow this uses does not showin
 This hack string causes the screen to be filled with a corrupted barcode style pattern. The calculator locks up on this screen and `ON` must be pressed to exit it.
 
 1. Perform Basic Overflow.
-2. Type 52 characters of filler, it can be any number, such as `0`.
+2. Type 52 characters of filler, it can be any number, such as `1`.
 3. Type `0:0`.
-4. Type 45 characters of filler, it can be any number, such as `0`.
+4. Type 45 characters of filler, it can be any number, such as `1`.
 5. Press `Right` `Right` `0` `DEL` `DEL`. Then press `=`. A glitched barcode will display.
