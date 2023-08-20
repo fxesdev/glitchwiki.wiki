@@ -20,6 +20,13 @@ The 83GT Plus model can be changed into Mode 68 via a formula in STAT Sub mode 0
 2. Enter `183²[x hat]`, then press `=`. [x hat] is the `x` character with a `^` symbol above it in the Regression menu.
 3. The calculator will be frozen, press `ON`. You are now in Mode 68 and can confirm by executing a formula and then pressing `ON` of which the history should be retained.
 
+### FX-82ES Plus
+The 82ES Plus model can be changed into Mode 68 via a formula in STAT Sub mode o.
+
+1. Enter STAT Sub mode 0
+2. Enter `(15(15(15(15r`, then press `=`. The `r` character can be obtained from the Regression menu.
+3. Press `ON`. You are now in Mode 68 and can confirm by executing a formula and then pressing `ON` of which the history should be retained.
+
 ## Basic Overflow
 Basic overflow is where the cursor is placed beyond the amount of bytes the current formula on the screen is using.
 It allows for bypassing the usual maximum limit of 100 bytes in the editable area.
