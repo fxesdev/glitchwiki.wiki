@@ -37,11 +37,11 @@ This involves using r corruption to overflow the editable area, allowing writes 
 3. Press `Log■□`. The screen will start to corrupt. In the lower box press `Abs`. In the upper box press `(` 10 times.
 4. Press `=` and then `Left`
 5. Move the cursor to the right of the Abs symbol that was place and press `sin` 7 times. Press `=` and `Left`.
-7. Move the cursor into the Abs box and press `(` 7 times. Press `=` and `Left`.
-8. Move the cursor to the left of the Abs symbol. Press `(` 6 times. Press `=` and `Left`.
-9. Press `(` 7 times, then press `=` and `Left`. Repeat this step 5 more times.
-10. Press `(` 5 times, the screen will go blank.
-11. Press `AC` and then Press `Shift` `9` `1` and `=` to Clear the Setup.
-12. Press `AC` and then Press `Shift` `9` `2` and `=` to Clear the Memory.
-13. The contrast register has been corrupted and will change the screen contrast once an equation is performed. Press `Shift` `SETUP` to go into the Setup menu. Press `Down` and `6` to change the contrast. Pressing `Left` a few times will fix the contrast.
-14. The calculator is now in 991ES mode which can be confirmed by pressing the `MODE` Key. The screen memory corruption effect is still in place however, and the calculator will reset after `ON` is pressed as this exploit causes the integrity check to fail.
+6. Move the cursor into the Abs box and press `(` 7 times. Press `=` and `Left`.
+7. Move the cursor to the left of the Abs symbol. Press `(` 6 times. Press `=` and `Left`.
+8. Press `(` 7 times, then press `=` and `Left`. Repeat this step 5 more times.
+9. Press `(` 5 times, the screen will go blank.
+10. Press `AC` and then Press `Shift` `9` `1` and `=` to Clear the Setup.
+11. Press `AC` and then Press `Shift` `9` `2` and `=` to Clear the Memory.
+12. The contrast register has been corrupted and will change the screen contrast once an equation is performed. Press `Shift` `SETUP` to go into the Setup menu. Press `Down` and `6` to change the contrast. Pressing `Left` a few times will fix the contrast.
+13. The calculator is now in 991ES mode which can be confirmed by pressing the `MODE` Key. The screen memory corruption effect is still in place however, and the calculator will reset after `ON` is pressed as this exploit causes the integrity check to fail.
