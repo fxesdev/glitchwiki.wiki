@@ -45,7 +45,7 @@ Please bear in mind that the version of Basic Overflow this uses does not showin
 3. Enter `8569` repeatedly until the `M` indicator in the top left of the screen appears.
 4. Press `AC`, `Left` and then `=`. This should execute the hack string which launches the Diagnostics.
 
-### Glitched Barcode Screen (FX-83GT Plus0
+### Glitched Barcode Screen (FX-83GT Plus)
 This hack string causes the screen to be filled with a corrupted barcode style pattern. The calculator locks up on this screen and `ON` must be pressed to exit it.
 
 1. Perform Basic Overflow.
