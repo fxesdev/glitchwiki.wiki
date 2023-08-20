@@ -11,9 +11,17 @@ It relies on a bug that exists in the replay memory history which causes the res
 4. Press = -> AC -> UP -> AC -> Left.
 5. Delete the "1" and the results of the Polar equation is now within the editable area including "r"
 
-### Screen corruption glitch
+### Screen corruption
 This causes the screen to corrupt before the CPU stops driving the LCD (Presumably due to corrupted registers, causing a single line to display) and powers off. The glitch causes the integrity check to fail, resulting in an automatic factory reset upon boot.
 
 1. Execute `1⁄1r`.
 2. Press Abs 5 times.
 3. Press √☐ 8 times.
+
+### Invalid Norm Mode
+This uses r to corrupt the Norm output format mode, causing the resulting output to be glitchy. This remains until Norm mode is changed or the calculator setup is cleared. Answers will show up as glitch characters, may be blank or give out strange results which may change when the S⇔D key is pressed.
+
+1. Execute `1:r`.
+2. Press = twice.
+3. Press MODE and Enter TABLE mode.
+4. Press ON
