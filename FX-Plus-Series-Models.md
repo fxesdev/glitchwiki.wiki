@@ -2,7 +2,7 @@
 These are confirmed to be working on all FX Plus Models (Excluding the FX-55 Plus)
 
 ## Stat Sub mode 0
-Stat Sub mode 0 is an invalid STAT mode that causes all available STAT functions & menus to be available in an unintended way, meaning that certain functions behave incorrect or point to incorrect memory locations. The mode is a result of resetting the calculator with `ON` while it is writing the STAT mode into memory, causing the STAT mode to be set as mode 0.
+Stat Sub mode 0 is an invalid STAT mode that causes all available STAT functions & menus to be available in an unintended way, meaning that certain functions behave incorrectly or point to incorrect memory locations. The mode is a result of resetting the calculator with `ON` while it is writing the STAT mode into memory, causing the STAT mode to be set as mode 0.
 
 1. Enter COMP Mode.
 2. Enter the STAT mode selection menu.
