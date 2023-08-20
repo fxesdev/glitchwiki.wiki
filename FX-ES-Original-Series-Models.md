@@ -36,7 +36,7 @@ This involves using r corruption to overflow the editable area, allowing writes 
 2. Press `Ans` 10 times
 3. Press `Log■□`. The screen will start to corrupt. In the lower box press `Abs`. In the upper box press `(` 10 times.
 4. Press `=` and then `Left`
-5. Move the cursor to the right of the Abs symbol that was place and press `sin` 7 times. Press `=` and `Left`.
+5. Move the cursor to the right of the Abs symbol that was placed and press `sin` 7 times. Press `=` and `Left`.
 6. Move the cursor into the Abs box and press `(` 7 times. Press `=` and `Left`.
 7. Move the cursor to the left of the Abs symbol. Press `(` 6 times. Press `=` and `Left`.
 8. Press `(` 7 times, then press `=` and `Left`. Repeat this step 5 more times.
