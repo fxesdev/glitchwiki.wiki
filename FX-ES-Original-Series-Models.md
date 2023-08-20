@@ -43,5 +43,5 @@ This involves using r corruption to overflow the editable area, allowing writes 
 9. Press `(` 5 times, the screen will go blank.
 10. Press `AC` and then Press `Shift` `9` `1` and `=` to Clear the Setup.
 11. Press `AC` and then Press `Shift` `9` `2` and `=` to Clear the Memory.
-12. The contrast register has been corrupted and will change the screen contrast once an equation is performed. Press `Shift` `SETUP` to go into the Setup menu. Press `Down` and `6` to change the contrast. Pressing `Left` a few times will fix the contrast.
+12. The contrast value has been corrupted and will change the screen contrast once an equation is performed. Press `Shift` `SETUP` to go into the Setup menu. Press `Down` and `6` to change the contrast. Pressing `Left` a few times will fix the contrast.
 13. The calculator is now in 991ES mode which can be confirmed by pressing the `MODE` Key. The screen memory corruption effect is still in place however, and the calculator will reset after `ON` is pressed as this exploit causes the integrity check to fail.
