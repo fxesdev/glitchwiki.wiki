@@ -31,8 +31,8 @@ The 82ES Plus model can be changed into Mode 68 via a formula in STAT Sub mode o
 Basic overflow is where the cursor is placed beyond the amount of bytes the current formula on the screen is using.
 It allows for bypassing the usual maximum limit of 100 bytes in the editable area.
 
-### FX-83GT Plus
-The 83GT Plus can do basic overflow in Mode 68.
+### FX-83GT Plus & FX-82 ES Plus
+The 83GT Plus & 82ES Plus can do basic overflow in Mode 68.
 
 1. Enter Mode 68.
 2. Type `2^(2` and press `=`.
