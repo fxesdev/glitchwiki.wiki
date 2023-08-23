@@ -1,1 +1,1 @@
-This wiki is part of the [fxesdev](https://github.com/fxesdev) organization.
+This wiki is part of the [CASIO CALC](https://github.com/fxesdev) organization.
