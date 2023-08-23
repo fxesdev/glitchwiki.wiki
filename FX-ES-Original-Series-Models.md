@@ -31,7 +31,7 @@ This uses `r` to corrupt the Norm output format mode, causing the resulting outp
 # FX-82ES, FX-83ES and FX-85ES Only
 These are confirmed to be working on the 82ES, 83ES, 85ES models.
 
-### FX-991ES Upgrade Exploit
+### FX-991ES/570ES Upgrade Exploit
 This involves using r corruption to overflow the editable area, allowing writes to unintended parts of RAM, which in this instanced changes the P mode.
 
 1. Obtain `r` in COMP mode using the Rect to Polar oversight.
