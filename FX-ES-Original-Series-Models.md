@@ -15,7 +15,7 @@ It relies on a bug that exists in the replay memory history which causes the res
 This causes the screen to corrupt before the CPU stops driving the LCD (Presumably due to corrupted registers, causing a single line to display) and powers off. The glitch causes the integrity check to fail, resulting in an automatic factory reset upon boot.
 
 1. Obtain `r` in COMP mode using the Rect to Polar oversight.
-2. Execute `1⁄1r`.
+2. Execute `1⁄1r`. This causes the stack pointer to become corrupted, moving memory writes to an unexpected area.
 3. Press 1Abs1 5 times.
 4. Press `√□` 8 times.
 
