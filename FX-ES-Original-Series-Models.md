@@ -16,7 +16,7 @@ This causes the screen to corrupt before the CPU stops driving the LCD (Presumab
 
 1. Obtain `r` in COMP mode using the Rect to Polar oversight.
 2. Execute `1⁄1r`. This causes the stack pointer to become corrupted, moving memory writes to an unexpected area.
-3. Press 1Abs1 5 times.
+3. Press `Abs` 5 times.
 4. Press `√□` 8 times.
 
 ### Invalid Norm Mode
