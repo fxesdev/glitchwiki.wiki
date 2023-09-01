@@ -2,7 +2,7 @@
 Basic overflow is possible in ClassWiz models, even in math input mode. It simply requires a model with conversion characters and the `SOLVE` (EX) or Solver (CW) function available.
 
 <ol>
-<li>Type <code>𝒙=AAin▸cm</code>.</li>
+<li>Type <code>𝒙=AAin▸cm</code>. On CW models you'll have to type this into the Solver (<code>[HOME]</code> > Equation > Solver).</li>
 <li> Do the appropriate actions for your ClassWiz model type:
 <ul>
 <li>EX: <code>[SHIFT]</code> <code>[CALC]</code>, then press <code>[↓]</code> to select A and type <code><sub>×10</sub>99</code>. This sets A to <code>1<sub>×10</sub>99</code>. Then press <code>[↑]</code> to select <code>𝒙</code> again and <code>[=]</code> <code>[AC]</code> <code>[←]</code>.</li>
