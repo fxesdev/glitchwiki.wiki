@@ -41,7 +41,7 @@ This uses `r` to corrupt the Norm output format mode, causing the resulting outp
 3. Press `(-)` and the `D` variable in an alternating pattern until the cursor turns into a block.
 4. Press `√□` The calculator will enter diagnostics mode. Pressing `AC` on the `TEST OK` Screen will corrupt the text and the calculator will crash.
 
-_This is potentially a form of ROP on the Non-Plus models._
+_This glitch is potentially a form of ROP on the Non-Plus models._
 
 # FX-82ES, FX-83ES and FX-85ES Only
 These are confirmed to be working on the 82ES, 83ES, 85ES models.
