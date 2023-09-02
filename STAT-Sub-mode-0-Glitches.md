@@ -30,3 +30,16 @@ See [Stat Sub mode 0](https://github.com/fxesdev/glitchwiki/wiki/FX-Plus-Series-
 2. Press `=`. `Math ERROR` will show. Press `Left` or `Right`.
 3. Remove the `ᴀ` and replace it with `x̂` so you have `1x̂`.
 4. Press `=`. Then press `Left` or `Right` and a glitched string will display.
+
+### CONVERSION menu glitch
+
+1. Enter `Ran#⁻¹x̂` and press `=`.
+2. The `CONVERSION` menu will display. Enter any value.
+3. A range of glitches may occur as this glitch appears to depend on something that is not static. The value entered seems to have no change.
+
+Glitches that occur may be:
+* Returning to the edit area. (Pressing `=` again will show `COMPLETE Press AC` and the calculator will crash).
+* Crashing the calculator or turning off (and in some cases failing the integrity check, causing a factory reset).
+* Showing a glitched `Ins` or `Norm` selection menu.
+* Showing glitch characters on the screen.
+* Causing the screen to corrupt and a single line to show, before powering off (Much like the FX-ES Non plus series screen corruption glitch).
