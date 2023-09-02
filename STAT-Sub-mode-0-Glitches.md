@@ -28,5 +28,5 @@ See [Stat Sub mode 0](https://github.com/fxesdev/glitchwiki/wiki/FX-Plus-Series-
 
 1. Enter `1ᴀ`
 2. Press `=`. `Math ERROR` will show. Press `Left` or `Right`.
-3. Remove the `ᴀ` and replace it with `x̂`.
+3. Remove the `ᴀ` and replace it with `x̂` so you have `1x̂`.
 4. Press `=`. Then press `Left` or `Right` and a glitched string will display.
