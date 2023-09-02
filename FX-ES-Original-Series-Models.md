@@ -31,7 +31,7 @@ This uses `r` to corrupt the Norm output format mode, causing the resulting outp
 ### Glitched ERROR Screen
 
 1. Obtain `r` in COMP mode using the Rect to Polar oversight.
-2. Enter a fraction before `r` for `1⁄1r`. Press `M+`.
+2. Enter a fraction before `r` for `1⁄1r`. Press `M+`. You will get `Syntax ERROR`. Press `AC`.
 3. Keep pressing `cos`. The screen will suddenly changed to a glitched screen with ERROR printed. The values may change if `sin` or `tan` are used.
 
 # FX-82ES, FX-83ES and FX-85ES Only
