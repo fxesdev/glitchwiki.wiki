@@ -21,5 +21,5 @@ See [Stat Sub mode 0](https://github.com/fxesdev/glitchwiki/wiki/FX-Plus-Series-
 3. In STAT menu, enter `3` for `Sum` and press `1` for `Σ𝑥²`
 4. Enter the `ᴀ` character.
 5. Press `=` on `Σ𝑥²ᴀ`. `Math ERROR` will appear. Press `Left` or `Right`
-6. Delete the `ᴀ` and an `x̂` so you have `Σ𝑥²x̂`.
+6. Delete the `ᴀ` and add an `x̂` so you have `Σ𝑥²x̂`.
 7. Press `=`, a barcode pattern will appear and the screen will turn off.
