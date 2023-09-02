@@ -5,13 +5,15 @@ See [Stat Sub mode 0](https://github.com/fxesdev/glitchwiki/wiki/FX-Plus-Series-
 ## FX-83GT Plus
 
 ### Information
-`x̂` can be obtained by pressing `Shift` and `1` to enter the STAT menu and pressing `5` for `Reg` and pressing `4`.
+`x̂` or `[xhat]` can be obtained by pressing `Shift` and `1` to enter the STAT menu and pressing `5` for `Reg` and pressing `4`.
 
-`ᴀ` can be obtained by pressing `Shift` and `1` to enter the STAT menu and pressing `5` for `Reg` and pressing `1`.
+`ᴀ` or `a` can be obtained by pressing `Shift` and `1` to enter the STAT menu and pressing `5` for `Reg` and pressing `1`.
+
+`[xhat]` and `a` will be used in this wiki due to display issues on mobile devices.
 
 ### Mode menu
 
-1. Enter `Abs(Ran# + 3x̂` and then press `M+`
+1. Enter `Abs(Ran# + 3[xhat]` and then press `M+`
 2. A `CONVERSION` Menu will appear. Enter `11` and press Enter. The mode menu will appear.
 
 ### Barcode Screen
@@ -19,27 +21,27 @@ See [Stat Sub mode 0](https://github.com/fxesdev/glitchwiki/wiki/FX-Plus-Series-
 1. Enter the STAT menu with `Shift` and `1` and select `2` for `Data`.
 2. Enter `1` for X1 and X2.
 3. In STAT menu, enter `3` for `Sum` and press `1` for `Σ𝑥²`
-4. Enter the `ᴀ` character.
-5. Press `=` on `Σ𝑥²ᴀ`. `Math ERROR` will appear. Press `Left` or `Right`
-6. Delete the `ᴀ` and add an `x̂` so you have `Σ𝑥²x̂`.
+4. Enter the `a` character.
+5. Press `=` on `Σ𝑥²a`. `Math ERROR` will appear. Press `Left` or `Right`
+6. Delete the `a` and add an `[xhat]` so you have `Σ𝑥²x̂`.
 7. Press `=`, a barcode pattern will appear and the screen will turn off.
 
 ### Glitched String
 
-1. Enter `1ᴀ`
+1. Enter `1a`
 2. Press `=`. `Math ERROR` will show. Press `Left` or `Right`.
-3. Remove the `ᴀ` and replace it with `x̂` so you have `1x̂`.
+3. Remove the `a` and replace it with `[xhat]` so you have `1[xhat]`.
 4. Press `=`. Then press `Left` or `Right` and a glitched string will display.
 
 ### Glitched VCT Mode
 
-1. Enter `1200²x̂`
+1. Enter `1200²[xhat]`
 2. Press `=`. The calculator will crash, press `ON`.
 3. The mode will now be a glitched mode that says `VCT` at the top but appears to behave like COMP LineIO mode as `Shift` and `5` do not enter the Vector menu. This is possibly due to the ROM not containing the Vector features.
 
 ### CONVERSION menu glitch
 
-1. Enter `Ran#⁻¹x̂` and press `=`.
+1. Enter `Ran#⁻¹[xhat]` and press `=`.
 2. The `CONVERSION` menu will display. Enter any value.
 3. A range of glitches may occur as this glitch appears to depend on something that is not static. The value entered seems to have no change.
 
