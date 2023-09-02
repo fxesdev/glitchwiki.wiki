@@ -11,7 +11,7 @@ See [Stat Sub mode 0](https://github.com/fxesdev/glitchwiki/wiki/FX-Plus-Series-
 
 ### Mode menu
 
-1. Enter `Abs(Ran# + 3x̂` and then `Shift` and `RCL` for `STO`. Press any variable.
+1. Enter `Abs(Ran# + 3x̂` and then press `M+`
 2. A `CONVERSION` Menu will appear. Enter `11` and press Enter. The mode menu will appear.
 
 ### Barcode Screen
