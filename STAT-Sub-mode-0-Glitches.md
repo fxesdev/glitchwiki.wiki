@@ -31,6 +31,12 @@ See [Stat Sub mode 0](https://github.com/fxesdev/glitchwiki/wiki/FX-Plus-Series-
 3. Remove the `ᴀ` and replace it with `x̂` so you have `1x̂`.
 4. Press `=`. Then press `Left` or `Right` and a glitched string will display.
 
+### Glitched VCT Mode
+
+1. Enter `1200²x̂`
+2. Press `=`. The calculator will crash, press `ON`.
+3. The mode will now be a glitched mode that says `VCT` at the top but appears to behave like COMP LineIO mode.
+
 ### CONVERSION menu glitch
 
 1. Enter `Ran#⁻¹x̂` and press `=`.
