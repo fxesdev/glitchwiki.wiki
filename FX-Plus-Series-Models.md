@@ -17,7 +17,7 @@ Mode 68 is an invalid COMP mode where calculator history is not cleared from the
 The 83GT Plus model can be changed into Mode 68 via a formula in STAT Sub mode 0.
 
 1. Enter STAT Sub mode 0.
-2. Enter `183²[x hat]`, then press `=`. [x hat] is the `x` character with a `^` symbol above it in the Regression menu.
+2. Enter `183²x̂`, then press `=`. `x̂` also known as x-hat is the `x` character with a `^` symbol above it in the Regression menu.
 3. The calculator will be frozen, press `ON`. You are now in Mode 68 and can confirm by executing a formula and then pressing `ON` of which the history should be retained.
 
 ### FX-82ES Plus
