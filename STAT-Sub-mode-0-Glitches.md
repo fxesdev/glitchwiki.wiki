@@ -35,7 +35,7 @@ See [Stat Sub mode 0](https://github.com/fxesdev/glitchwiki/wiki/FX-Plus-Series-
 
 1. Enter `1200²x̂`
 2. Press `=`. The calculator will crash, press `ON`.
-3. The mode will now be a glitched mode that says `VCT` at the top but appears to behave like COMP LineIO mode.
+3. The mode will now be a glitched mode that says `VCT` at the top but appears to behave like COMP LineIO mode as `Shift` and `5` do not enter the Vector menu.
 
 ### CONVERSION menu glitch
 
