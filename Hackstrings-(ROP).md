@@ -17,7 +17,7 @@ Please bear in mind that the version of Basic Overflow this uses does not showin
 
 ## FX-83GT Plus
 
-### Glitched Barcode Screen)
+### Glitched Barcode Screen
 This hack string causes the screen to be filled with a corrupted barcode style pattern. The calculator locks up on this screen and `ON` must be pressed to exit it.
 
 1. Perform Basic Overflow.
