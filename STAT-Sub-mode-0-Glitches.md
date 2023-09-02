@@ -23,3 +23,10 @@ See [Stat Sub mode 0](https://github.com/fxesdev/glitchwiki/wiki/FX-Plus-Series-
 5. Press `=` on `Σ𝑥²ᴀ`. `Math ERROR` will appear. Press `Left` or `Right`
 6. Delete the `ᴀ` and add an `x̂` so you have `Σ𝑥²x̂`.
 7. Press `=`, a barcode pattern will appear and the screen will turn off.
+
+### Glitched String
+
+1. Enter `ᴀᴀ+x̂`
+2. Press `=`. `Math ERROR` will show. Press `Left` or `Right`.
+3. Remove the `ᴀᴀ+` and type `3` so you get `3x̂`.
+4. Press `=`. Then press `Left` or `Right` and a glitched string will display.
