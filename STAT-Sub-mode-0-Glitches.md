@@ -42,4 +42,5 @@ Glitches that occur may be:
 * Crashing the calculator or turning off (and in some cases failing the integrity check, causing a factory reset).
 * Showing a glitched `Ins` or `Norm` selection menu.
 * Showing glitch characters on the screen.
+* Entering a glitched `VCT` mode (that appears to work the same as COMP LineIO mode)
 * Causing the screen to corrupt and a single line to show, before powering off (Much like the FX-ES Non plus series screen corruption glitch).
