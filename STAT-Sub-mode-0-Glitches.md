@@ -3,9 +3,14 @@
 See [Stat Sub mode 0](https://github.com/fxesdev/glitchwiki/wiki/FX-Plus-Series-Models#stat-sub-mode-0) in order to enter this mode.
 
 ## FX-83GT Plus
+
+### Information
+`x̂` can be obtained by pressing `Shift` and `1` to enter the STAT menu and pressing `5` for `Reg` and pressing `4`.
+`ᴀ` can be obtained by pressing `Shift` and `1` to enter the STAT menu and pressing `5` for `Reg` and pressing `1`.
+
 ### Mode menu
 
-1. Enter `Abs(Ran# + 3[x-hat]` and then `Shift` and `RCL` for `STO`. Press any variable.
+1. Enter `Abs(Ran# + 3x̂` and then `Shift` and `RCL` for `STO`. Press any variable.
 2. A `CONVERSION` Menu will appear. Enter `11` and press Enter. The mode menu will appear.
 
 ### Barcode Screen
