@@ -10,7 +10,7 @@ Stat Sub mode 0 is an invalid STAT mode that causes all available STAT functions
 4. You can check if STAT sub mode 0 is active by pressing `SHIFT` `1` and seeing if `5:Reg` is displayed in the menu. The characters contained within the Regressions menu are not intended to be used in this mode and point to unintended memory addresses.
 5. If the reset is performed too early the Calculator will still be in COMP Mode. If the Calculator is in STAT mode but the Regressions menu is not shown, the reset was performed too late. In this case, go back to COMP mode and try again.
 
-See [https://github.com/fxesdev/glitchwiki/wiki/STAT-Sub-mode-0-Glitches](Stat Sub mode 0 Glitches)
+See [STAT Sub mode 0 Glitches](https://github.com/fxesdev/glitchwiki/wiki/STAT-Sub-mode-0-Glitches)
 
 ## Mode 68
 Mode 68 is an invalid COMP mode where calculator history is not cleared from the replay memory after pressing `ON` or clearing the Setup.
