@@ -6,6 +6,7 @@ See [Stat Sub mode 0](https://github.com/fxesdev/glitchwiki/wiki/FX-Plus-Series-
 
 ### Information
 `x̂` can be obtained by pressing `Shift` and `1` to enter the STAT menu and pressing `5` for `Reg` and pressing `4`.
+
 `ᴀ` can be obtained by pressing `Shift` and `1` to enter the STAT menu and pressing `5` for `Reg` and pressing `1`.
 
 ### Mode menu
