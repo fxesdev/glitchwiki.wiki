@@ -37,6 +37,13 @@ This uses `r` to corrupt the Norm output format mode, causing the resulting outp
 # FX-82ES, FX-83ES and FX-85ES Only
 These are confirmed to be working on the 82ES, 83ES, 85ES models.
 
+### Diagnostics Mode Subroutine
+
+1. Obtain `r` in COMP mode using the Rect to Polar oversight.
+2. Execute `1⁄1r`. Then press `AC`.
+3. Press `(-)` and the `D` variable in an alternating pattern until the cursor turns into a block.
+4. Press `√□` The calculator will enter diagnostics mode. Pressing `AC` on the `TEST OK` Screen will corrupt the text and the calculator will crash.
+
 ### FX-991ES/570ES Upgrade Exploit
 This involves using r corruption to overflow the editable area, allowing writes to unintended parts of RAM, which in this instanced changes the P mode.
 
