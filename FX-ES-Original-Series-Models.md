@@ -28,6 +28,12 @@ This uses `r` to corrupt the Norm output format mode, causing the resulting outp
 4. Press `MODE` and Enter `TABLE` mode.
 5. Press `ON`
 
+### Glitched ERROR Screen
+
+1. Obtain `r` in COMP mode using the Rect to Polar oversight.
+2. Execute `1⁄1r`.
+3. Keep pressing `cos`. The screen will suddenly changed to a glitched screen with ERROR printed. The values may change if `sin` or `tan` are used.
+
 # FX-82ES, FX-83ES and FX-85ES Only
 These are confirmed to be working on the 82ES, 83ES, 85ES models.
 
