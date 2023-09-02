@@ -2,6 +2,8 @@
 A hack string is just another word for ROP (Return Oriented Programming) payload which is entered via basic overflow.
 Hack strings consist of 52 padding characters, then 3 bytes of ROP code and then additional padding characters so that 100 bytes have been entered.
 
+See [Basic Overflow](https://github.com/fxesdev/glitchwiki/wiki/FX-Plus-Series-Models#basic-overflow) to enter hackstrings.
+
 ## FX-82ES Plus & FX-83GT Plus
 
 ### Diagnostics Mode
