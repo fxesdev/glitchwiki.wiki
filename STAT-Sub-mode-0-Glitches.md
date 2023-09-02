@@ -16,7 +16,7 @@ See [Stat Sub mode 0](https://github.com/fxesdev/glitchwiki/wiki/FX-Plus-Series-
 
 ### Barcode Screen
 
-1. Enter the STAT menu with `Shift and `1` and select `2` for `Data`.
+1. Enter the STAT menu with `Shift` and `1` and select `2` for `Data`.
 2. Enter `1` for X1 and X2.
 3. In STAT menu, enter `3` for `Sum` and press `1` for `Σ𝑥²`
 4. Enter the `ᴀ` character.
