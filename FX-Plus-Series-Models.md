@@ -21,7 +21,7 @@ The 83GT Plus model can be changed into Mode 68 via a formula in STAT Sub mode 0
 3. The calculator will be frozen, press `ON`. You are now in Mode 68 and can confirm by executing a formula and then pressing `ON` of which the history should be retained.
 
 ### FX-82ES Plus
-The 82ES Plus model can be changed into Mode 68 via a formula in STAT Sub mode o.
+The 82ES Plus model can be changed into Mode 68 via a formula in STAT Sub mode 0.
 
 1. Enter STAT Sub mode 0
 2. Enter `(15(15(15(15r`, then press `=`. The `r` character can be obtained from the Regression menu.
