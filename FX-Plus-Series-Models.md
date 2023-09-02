@@ -38,3 +38,5 @@ The 83GT Plus & 82ES Plus can do basic overflow in Mode 68.
 2. Type `2^(2` and press `=`.
 3. Clear the setup with `SHIFT` `9` `1` and then `=` and `AC`.
 4. Press `Up` `Right` `Right` `DEL` `Left` `DEL` `DEL` `Right` `Right`. This should leave you with an empty box which hack strings can be entered in. Please bear in mind that this version of Basic Overflow does not showing the characters as you are typing them, however they are still being entered into memory.
+
+ See [Hackstrings (ROP)](https://github.com/fxesdev/glitchwiki/wiki/Hackstrings-(ROP))
