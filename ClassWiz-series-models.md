@@ -17,14 +17,14 @@ On linear input mode on EX models, you can also do the basic overflow method wit
 When a character is placed next to the character converter and then a 1-byte character is placed in between and deleted (using a 2-byte character doesn't work), the `Fb` byte is treated as part of the deleted character and gets deleted as well. This allows you to obtain characters that are normally impossible to obtain.
 
 Here's a simple guide to create a a character converter and get an untypable 2-byte character with it:
-0. Find the high and low byte of the character you want to obtain.
-1. Do basic overflow in math input mode (for linear input mode you must use the method with the sum function).
-2. Type a 2-byte character (the `Ran#` character, a constant or a conversion character). Its high byte will be the high byte of the character you want to get. Constants and the `Ran#` character have high byte `FD`, while most conversion characters have high byte `FE`. Some other region-exclusive conversion characters have high byte `FA`.
-3. Type another 2-byte character. It can be anything you want.
-4. Now press `[←]` twice then `[DEL]`. The second 2-byte character you typed will show up.
-5. Repeatedly press `[←]` to move the cursor to the beginning of the expression, before the first character. Then press `[←]` one more time to overflow again.
-6. Now type a 2-byte character. Its low byte will be the low byte of the character you want to get.
-7. Now do `[←]`×2 `[→]`, type a 1-byte character, delete it and `[←]`.
+1. Find the high and low byte of the character you want to obtain.
+2. Do basic overflow in math input mode (for linear input mode you must use the method with the sum function).
+3. Type a 2-byte character (the `Ran#` character, a constant or a conversion character). Its high byte will be the high byte of the character you want to get. Constants and the `Ran#` character have high byte `FD`, while most conversion characters have high byte `FE`. Some other region-exclusive conversion characters have high byte `FA`.
+4. Type another 2-byte character. It can be anything you want.
+5. Now press `[←]` twice then `[DEL]`. The second 2-byte character you typed will show up.
+6. Repeatedly press `[←]` to move the cursor to the beginning of the expression, before the first character. Then press `[←]` one more time to overflow again.
+7. Now type a 2-byte character. Its low byte will be the low byte of the character you want to get.
+8. Now do `[←]`×2 `[→]`, type a 1-byte character, delete it and `[←]`.
 
 ## `an` character
 The `an` character is an untypable character with hex code `0xFD20`. It's similar to `r` on ES and ES PLUS models, as both characters corrupt the stack and cause the CPU to run unintended code.
