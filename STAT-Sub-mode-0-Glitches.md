@@ -16,7 +16,7 @@ See [Stat Sub mode 0](https://github.com/fxesdev/glitchwiki/wiki/FX-Plus-Series-
 1. Enter `Abs(Ran# + 3[xhat]` and then press `M+`
 2. A `CONVERSION` Menu will appear. Enter `11` and press Enter. The mode menu will appear.
 
-### Barcode Screen
+### Barcode Screen (Data table glitch)
 
 1. Enter the STAT menu with `Shift` and `1` and select `2` for `Data`.
 2. Enter `1` for X1 and X2.
@@ -25,13 +25,6 @@ See [Stat Sub mode 0](https://github.com/fxesdev/glitchwiki/wiki/FX-Plus-Series-
 5. Press `=` on `Σ𝑥²a`. `Math ERROR` will appear. Press `Left` or `Right`
 6. Delete the `a` and add an `[xhat]` so you have `Σ𝑥²x̂`.
 7. Press `=`, a barcode pattern will appear and the screen will turn off.
-
-### Glitched String
-
-1. Enter `1a`
-2. Press `=`. `Math ERROR` will show. Press `Left` or `Right`.
-3. Remove the `a` and replace it with `[xhat]` so you have `1[xhat]`.
-4. Press `=`. Then press `Left` or `Right` and a glitched string will display.
 
 ### Glitched VCT Mode
 
